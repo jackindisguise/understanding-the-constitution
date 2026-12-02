@@ -9,6 +9,15 @@ The Preamble, Articles I–VII and all 27 amendments, one note per clause, in or
 
 ---
 
+## See also
+
+### Memorizing the Constitution
+The companion deck for learning the exact wording, one blank at a time.
+
+[![Latest release](https://img.shields.io/github/v/release/jackindisguise/memorizing-the-constitution)](https://github.com/jackindisguise/memorizing-the-constitution/releases/latest) [![AnkiWeb](https://img.shields.io/static/v1?label=AnkiWeb&message=Shared%20deck&color=0a6cff)](https://ankiweb.net/shared/info/264697221) [![Source](https://img.shields.io/static/v1?label=source&message=GitHub&logo=github&color=181717)](https://github.com/jackindisguise/memorizing-the-constitution)
+
+---
+
 ## Cards
 
 ### Clause to Summary
