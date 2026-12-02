@@ -18,7 +18,7 @@ Its companion, *Memorizing the Constitution*, drills the exact wording with fill
 | Card | Front | Back |
 |---|---|---|
 | Clause to Summary | the clause's reference and short title | adds the plain-English summary |
-| Summary to Clause | the summary alone | adds the title and then the reference, below the summary |
+| Summary to Clause | the summary alone | adds the reference and then the title, below the summary |
 
 - **Extra box:** where there is something to add, the back also shows the section's name, an amendment's ratification date and how a later amendment changed the clause. The clause's own wording is not on the cards.
 - **Sub-decks:**

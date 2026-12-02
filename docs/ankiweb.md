@@ -40,7 +40,7 @@ Where an amendment has since changed a clause, the back says so.
 ---
 
 ## What is on each card
-- **Reference**, such as *Article I, Section 8, Clause 3*: at the top on *Clause to Summary*, below the title on the back of *Summary to Clause*
+- **Reference**, such as *Article I, Section 8, Clause 3*: at the top on *Clause to Summary*, below the summary on the back of *Summary to Clause*
 - **Short title** of the clause
 - **Summary** of what it does
 - **On the back**, where there is something to add, an *Extra* box with the section's name, an amendment's ratification date and any later change
