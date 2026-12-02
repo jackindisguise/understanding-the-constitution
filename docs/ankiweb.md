@@ -50,17 +50,15 @@ Where an amendment has since changed a clause, the back says so.
 ## Organisation
 **278 cards** from 139 notes, in numbered sub-decks that follow the document:
 
-| Sub-deck | Cards |
-|---|---:|
-| Preamble | 2 |
-| Article I - Legislative Branch | 106 |
-| Article II - Executive Branch | 26 |
-| Article III - Judicial Branch | 12 |
-| Article IV - The States | 14 |
-| Article V - Amendments | 2 |
-| Article VI - Supremacy and Oaths | 6 |
-| Article VII - Ratification | 2 |
-| Amendments (one sub-deck each, I–XXVII) | 108 |
+- **Preamble**: 2 cards
+- **Article I - Legislative Branch**: 106 cards
+- **Article II - Executive Branch**: 26 cards
+- **Article III - Judicial Branch**: 12 cards
+- **Article IV - The States**: 14 cards
+- **Article V - Amendments**: 2 cards
+- **Article VI - Supremacy and Oaths**: 6 cards
+- **Article VII - Ratification**: 2 cards
+- **Amendments (one sub-deck each, I–XXVII)**: 108 cards
 
 Each note makes two cards. To avoid seeing both on the same day, turn on **Bury new siblings** and **Bury review siblings** in the deck options (under *Burying*).
 
