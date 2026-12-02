@@ -1,6 +1,6 @@
 {
 	"name": "constitution-understanding-deck",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"private": true,
 	"type": "module",
 	"description": "Scripts and data to generate the Constitution: Understanding Anki deck.",

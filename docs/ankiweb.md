@@ -1,6 +1,6 @@
 # 📜 Understanding the Constitution
 
-![Version](https://img.shields.io/static/v1?label=version&message=0.1.0&color=blue) <!-- x-release-please-version -->
+![Version](https://img.shields.io/static/v1?label=version&message=1.0.0&color=blue) <!-- x-release-please-version -->
 ![Notes](https://img.shields.io/static/v1?label=notes&message=139&color=brightgreen) ![Cards](https://img.shields.io/static/v1?label=cards&message=278&color=orange)
 [![Source](https://img.shields.io/static/v1?label=source&message=GitHub&logo=github&color=181717)](https://github.com/jackindisguise/understanding-the-constitution)
 
@@ -40,7 +40,7 @@ Where an amendment has since changed a clause, the back says so.
 ---
 
 ## What is on each card
-- **Reference** at the top, such as *Article I, Section 8, Clause 3*
+- **Reference**, such as *Article I, Section 8, Clause 3*: at the top on *Clause to Summary*, below the title on the back of *Summary to Clause*
 - **Short title** of the clause
 - **Summary** of what it does
 - **On the back**, where there is something to add, an *Extra* box with the section's name, an amendment's ratification date and any later change
@@ -64,7 +64,7 @@ Where an amendment has since changed a clause, the back says so.
 
 Each note makes two cards. To avoid seeing both on the same day, turn on **Bury new siblings** and **Bury review siblings** in the deck options (under *Burying*).
 
-Some titles repeat, such as *Enforcement* in several amendments. The reference at the top tells them apart.
+Some titles repeat, such as *Enforcement* in several amendments. The reference tells them apart.
 
 ---
 
