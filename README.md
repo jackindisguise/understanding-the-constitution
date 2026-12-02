@@ -1,11 +1,20 @@
 # 📜 Understanding the Constitution
 
-![Notes](https://img.shields.io/static/v1?label=notes&message=139&color=brightgreen) ![Cards](https://img.shields.io/static/v1?label=cards&message=278&color=orange) ![Node](https://img.shields.io/static/v1?label=node&message=%E2%89%A522.12&color=339933)
+[![Latest release](https://img.shields.io/github/v/release/jackindisguise/understanding-the-constitution)](https://github.com/jackindisguise/understanding-the-constitution/releases/latest)
+![Notes](https://img.shields.io/static/v1?label=notes&message=139&color=brightgreen) ![Cards](https://img.shields.io/static/v1?label=cards&message=278&color=orange)
+![Node](https://img.shields.io/static/v1?label=node&message=%E2%89%A522.12&color=339933)
 
 **An Anki deck for learning what each clause of the United States Constitution does, in plain English.**
 This project holds everything needed to generate the deck's data and package.
 
-Its companion, *Memorizing the Constitution*, drills the exact wording with fill-in-the-blank cards.
+---
+
+## See also
+
+### Memorizing the Constitution
+The companion deck for learning the exact wording, one blank at a time.
+
+[![Latest release](https://img.shields.io/github/v/release/jackindisguise/memorizing-the-constitution)](https://github.com/jackindisguise/memorizing-the-constitution/releases/latest) [![AnkiWeb](https://img.shields.io/static/v1?label=AnkiWeb&message=Shared%20deck&color=0a6cff)](https://ankiweb.net/shared/info/264697221) [![Source](https://img.shields.io/static/v1?label=source&message=GitHub&logo=github&color=181717)](https://github.com/jackindisguise/memorizing-the-constitution)
 
 ---
 
@@ -18,7 +27,7 @@ Its companion, *Memorizing the Constitution*, drills the exact wording with fill
 | Card | Front | Back |
 |---|---|---|
 | Clause to Summary | the clause's reference and short title | adds the plain-English summary |
-| Summary to Clause | the summary alone | adds the title and then the reference, below the summary |
+| Summary to Clause | the summary alone | adds the reference and then the title, below the summary |
 
 - **Extra box:** where there is something to add, the back also shows the section's name, an amendment's ratification date and how a later amendment changed the clause. The clause's own wording is not on the cards.
 - **Sub-decks:**

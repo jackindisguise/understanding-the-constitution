@@ -9,6 +9,15 @@ The Preamble, Articles I–VII and all 27 amendments, one note per clause, in or
 
 ---
 
+## See also
+
+### Memorizing the Constitution
+The companion deck for learning the exact wording, one blank at a time.
+
+[![Latest release](https://img.shields.io/github/v/release/jackindisguise/memorizing-the-constitution)](https://github.com/jackindisguise/memorizing-the-constitution/releases/latest) [![AnkiWeb](https://img.shields.io/static/v1?label=AnkiWeb&message=Shared%20deck&color=0a6cff)](https://ankiweb.net/shared/info/264697221) [![Source](https://img.shields.io/static/v1?label=source&message=GitHub&logo=github&color=181717)](https://github.com/jackindisguise/memorizing-the-constitution)
+
+---
+
 ## Cards
 
 ### Clause to Summary
@@ -40,7 +49,7 @@ Where an amendment has since changed a clause, the back says so.
 ---
 
 ## What is on each card
-- **Reference**, such as *Article I, Section 8, Clause 3*: at the top on *Clause to Summary*, below the title on the back of *Summary to Clause*
+- **Reference**, such as *Article I, Section 8, Clause 3*: at the top on *Clause to Summary*, below the summary on the back of *Summary to Clause*
 - **Short title** of the clause
 - **Summary** of what it does
 - **On the back**, where there is something to add, an *Extra* box with the section's name, an amendment's ratification date and any later change
@@ -50,17 +59,15 @@ Where an amendment has since changed a clause, the back says so.
 ## Organisation
 **278 cards** from 139 notes, in numbered sub-decks that follow the document:
 
-| Sub-deck | Cards |
-|---|---:|
-| Preamble | 2 |
-| Article I - Legislative Branch | 106 |
-| Article II - Executive Branch | 26 |
-| Article III - Judicial Branch | 12 |
-| Article IV - The States | 14 |
-| Article V - Amendments | 2 |
-| Article VI - Supremacy and Oaths | 6 |
-| Article VII - Ratification | 2 |
-| Amendments (one sub-deck each, I–XXVII) | 108 |
+- **Preamble**: 2 cards
+- **Article I - Legislative Branch**: 106 cards
+- **Article II - Executive Branch**: 26 cards
+- **Article III - Judicial Branch**: 12 cards
+- **Article IV - The States**: 14 cards
+- **Article V - Amendments**: 2 cards
+- **Article VI - Supremacy and Oaths**: 6 cards
+- **Article VII - Ratification**: 2 cards
+- **Amendments (one sub-deck each, I–XXVII)**: 108 cards
 
 Each note makes two cards. To avoid seeing both on the same day, turn on **Bury new siblings** and **Bury review siblings** in the deck options (under *Burying*).
 
