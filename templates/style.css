@@ -122,6 +122,32 @@ html {
   border-color: rgba(68, 138, 255, 0.35);
 }
 
+/* Summary to Clause, back: the answer reads downward from the question: title, then reference, then the Extra box.
+   All of it is in the page flow, so the question and answer are centered on the card as one group. */
+.answer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 1.4em;
+  line-height: 1.5;
+}
+
+.answer .section {
+  position: relative;
+  bottom: auto;
+  left: auto;
+  transform: none;
+  max-width: 100%;
+  margin-top: 0.7em;
+}
+
+.answer .extra {
+  position: relative;      /* still anchors the space below the box */
+  top: auto;
+  left: auto;
+  transform: none;
+}
+
 .cloze {
   font-weight: bold;
   color: blue;
