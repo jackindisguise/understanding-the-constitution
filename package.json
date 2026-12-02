@@ -1,0 +1,25 @@
+{
+	"name": "constitution-understanding-deck",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "Scripts and data to generate the Constitution: Understanding Anki deck.",
+	"scripts": {
+		"parse": "node scripts/parse-constitution.js",
+		"records": "node scripts/build-records.js",
+		"notes": "node scripts/build-notes.js",
+		"apkg": "npm run apkg:build && npm run apkg:describe",
+		"apkg:build": "node scripts/build-apkg.js",
+		"apkg:describe": "node scripts/add-deck-descriptions.js",
+		"examples": "node scripts/build-examples.js",
+		"build": "npm run records && npm run notes"
+	},
+	"dependencies": {
+		"anki-apkg-export": "^5.0.0",
+		"jszip": "^3.10.2",
+		"sql.js": "^1.16.0"
+	},
+	"engines": {
+		"node": ">=22.12"
+	}
+}

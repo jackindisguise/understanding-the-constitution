@@ -1,0 +1,5 @@
+node_modules/
+build/
+# Constitution Annotated: large downloaded source and its extracted text (see README)
+data/raw/GPO-CONAN-2022.pdf
+data/raw/conan.txt

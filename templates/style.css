@@ -1,0 +1,132 @@
+/* Based on the "Cloze w/ Section" note type: centred text, the section as a pill above it, an "Extra" box below on the back.
+   Differences: Constitution clauses can run to a few hundred words, so the text is smaller than the original 200%
+   and the card is wider. */
+#qa {
+  position: relative;      /* anchor for .extra and .section */
+  font-size: 140%;
+}
+
+.front, .back {
+  max-width: 720px;
+  text-align: left;
+  line-height: 1.5;
+}
+
+/* Shrink the text on narrower screens. .extra and .section are sized as a percentage of #qa,
+   so they scale down with it. */
+@media (max-width: 900px) {
+  #qa { font-size: 120%; }
+  .front, .back { max-width: 560px; }
+}
+
+@media (max-width: 600px) {
+  #qa { font-size: 100%; }
+  .front, .back { max-width: 340px; }
+}
+
+@media (max-width: 380px) {
+  #qa { font-size: 85%; }
+  .front, .back { max-width: 260px; }
+}
+
+/* Size against the page, not 100vh: on phones vh includes the area under the browser/app bars,
+   which makes the card taller than the screen (scrollbar, text pushed below center). */
+html {
+  height: 100%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100%;
+  margin: 0;
+  padding: 56px 20px;   /* top: keeps long cards clear of the reference pill */
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.extra {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: min(90vw, 28em);
+  margin-top: 1em;
+  padding: 0.7em 1em 0.8em 1.1em;
+  box-sizing: border-box;
+
+  text-align: left;
+  font-size: 75%;
+  line-height: 1.45;
+
+  background: rgba(68, 138, 255, 0.08);
+  border: 1px solid rgba(68, 138, 255, 0.25);
+  border-left: 4px solid #448aff;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Space under the box, so it never ends flush with the bottom of the screen when the card scrolls. The box is
+   absolutely positioned, where a bottom margin would not lengthen the page, so an empty block hangs below it. */
+.extra::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 1px;
+  height: 48px;
+}
+
+.extra::before {
+  content: "EXTRA";
+  display: block;
+  margin-bottom: 0.35em;
+  font-size: 100%;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #448aff;
+}
+
+/* Label above the text (here the clause's reference). The text is centered in the card, so the gap above it is
+   (H - h) / 2, with H the card height and h the text height. The label's center goes half that gap
+   above the text: bottom = 100% (h) + (H - h) / 4 = 75% + H / 4. H is taken as the viewport height
+   (dvh where supported). max() keeps it at least a little above the text when the text is tall. */
+.section {
+  position: absolute;
+  bottom: max(calc(100% + 0.9em), calc(75% + 25vh));
+  bottom: max(calc(100% + 0.9em), calc(75% + 25dvh));
+  left: 50%;
+  transform: translate(-50%, 50%);
+  width: max-content;
+  max-width: 90vw;
+  padding: 0.25em 0.9em;
+  box-sizing: border-box;
+
+  font-size: 70%;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #448aff;
+
+  background: rgba(68, 138, 255, 0.08);
+  border: 1px solid rgba(68, 138, 255, 0.25);
+  border-radius: 999px;
+}
+
+.nightMode .section {
+  background: rgba(68, 138, 255, 0.14);
+  border-color: rgba(68, 138, 255, 0.35);
+}
+
+.cloze {
+  font-weight: bold;
+  color: blue;
+}
+
+.nightMode .cloze {
+  color: lightblue;
+}

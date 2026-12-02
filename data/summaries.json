@@ -1,0 +1,945 @@
+{
+	"preamble": {
+		"section": "The Preamble",
+		"clauses": [
+			{
+				"title": "The Preamble",
+				"summary": "States who is creating the Constitution (\"We the People\") and why: to build a stronger union, with justice, peace at home, defense, and general well-being, and to protect liberty for current and future generations."
+			}
+		]
+	},
+	"a1s1": {
+		"section": "Legislative Vesting Clause",
+		"clauses": [
+			{
+				"title": "Legislative Vesting Clause",
+				"summary": "All lawmaking power the Constitution grants belongs to Congress, which has two chambers: the Senate and the House of Representatives."
+			}
+		]
+	},
+	"a1s2": {
+		"section": "The House of Representatives",
+		"clauses": [
+			{
+				"title": "Elections and terms",
+				"summary": "Members are chosen every two years by the people, and voters need the same qualifications as voters for the largest branch of their state legislature."
+			},
+			{
+				"title": "Qualifications",
+				"summary": "A Representative must be at least 25, a citizen for seven years, and an inhabitant of the state they represent when elected."
+			},
+			{
+				"title": "Apportionment and census",
+				"summary": "Seats and direct taxes are divided among states by population, counted in a census every ten years; each state gets at least one seat.",
+				"notes": "The three-fifths counting rule was superseded by the Fourteenth Amendment, Section 2."
+			},
+			{
+				"title": "Vacancies",
+				"summary": "If a seat becomes vacant, the state's governor calls a special election to fill it."
+			},
+			{
+				"title": "Speaker and impeachment",
+				"summary": "The House picks its own Speaker and officers and has the sole power to impeach."
+			}
+		]
+	},
+	"a1s3": {
+		"section": "The Senate",
+		"clauses": [
+			{
+				"title": "Two senators per state",
+				"summary": "Each state has two senators with six-year terms and one vote each.",
+				"notes": "Selection of senators by state legislatures was replaced by direct election in the Seventeenth Amendment."
+			},
+			{
+				"title": "Classes and vacancies",
+				"summary": "Senators are split into three classes so that one third are up every two years, and there are rules for filling vacancies.",
+				"notes": "The Seventeenth Amendment changed how Senate vacancies are filled."
+			},
+			{
+				"title": "Qualifications",
+				"summary": "A senator must be at least 30, a citizen for nine years, and an inhabitant of the state when elected."
+			},
+			{
+				"title": "Vice President presides",
+				"summary": "The Vice President is President of the Senate but votes only to break a tie."
+			},
+			{
+				"title": "Senate officers",
+				"summary": "The Senate chooses its other officers, including a President pro tempore to preside when the Vice President is absent."
+			},
+			{
+				"title": "Impeachment trials",
+				"summary": "The Senate has the sole power to try impeachments, under oath. The Chief Justice presides when the President is tried, and conviction takes two thirds of members present."
+			},
+			{
+				"title": "Impeachment penalties",
+				"summary": "Judgment is limited to removal from office and disqualification from holding future office, but the person can still face ordinary criminal trial."
+			}
+		]
+	},
+	"a1s4": {
+		"section": "Elections and Meetings of Congress",
+		"clauses": [
+			{
+				"title": "Times, places and manner",
+				"summary": "States decide how, when and where congressional elections are held, but Congress can pass laws to override them (except about where senators are chosen)."
+			},
+			{
+				"title": "Annual meeting",
+				"summary": "Congress must meet at least once a year.",
+				"notes": "The Constitution set the meeting for the first Monday in December; the Twentieth Amendment moved it to January 3."
+			}
+		]
+	},
+	"a1s5": {
+		"section": "Rules of Congressional Procedure",
+		"clauses": [
+			{
+				"title": "Judging members and quorum",
+				"summary": "Each house judges the elections and qualifications of its own members; a majority is a quorum, though a smaller group can compel absent members to attend."
+			},
+			{
+				"title": "Rules and discipline",
+				"summary": "Each house sets its own rules, can punish members for disorderly behavior, and can expel a member with a two-thirds vote."
+			},
+			{
+				"title": "Journal",
+				"summary": "Each house keeps and publishes a journal of its proceedings (secret matters excepted), and a fifth of members present can require recorded yea and nay votes."
+			},
+			{
+				"title": "Adjournment",
+				"summary": "During a session, neither house may adjourn for more than three days or move elsewhere without the other's consent."
+			}
+		]
+	},
+	"a1s6": {
+		"section": "Pay, Privileges and Restrictions of Members",
+		"clauses": [
+			{
+				"title": "Pay and privileges",
+				"summary": "Members are paid by law from the U.S. Treasury. They are protected from arrest while attending Congress (except for treason, felony or breach of the peace) and cannot be questioned elsewhere for anything said in debate (the Speech or Debate Clause).",
+				"notes": "The Twenty-Seventh Amendment says a change in congressional pay takes effect only after the next House election."
+			},
+			{
+				"title": "Holding two offices",
+				"summary": "A member cannot be appointed to a federal civil office created, or given a raise, during their term, and no one holding a federal office can serve in Congress at the same time."
+			}
+		]
+	},
+	"a1s7": {
+		"section": "How a Bill Becomes Law",
+		"clauses": [
+			{
+				"title": "Revenue bills",
+				"summary": "All bills to raise revenue must start in the House of Representatives, though the Senate may amend them."
+			},
+			{
+				"title": "Presentment and veto",
+				"summary": "A bill passed by both houses goes to the President, who signs it into law or returns it with objections. Congress can override with a two-thirds vote in each house."
+			},
+			{
+				"title": "Orders and resolutions",
+				"summary": "Any order, resolution or vote needing both houses (other than on adjournment) must also go to the President and be treated like a bill."
+			}
+		]
+	},
+	"a1s8": {
+		"section": "Powers of Congress",
+		"clauses": [
+			{
+				"title": "Taxing and spending",
+				"summary": "Congress can lay and collect taxes, duties and excises to pay debts and provide for defense and general welfare; they must be uniform nationwide."
+			},
+			{
+				"title": "Borrowing",
+				"summary": "Congress can borrow money on the credit of the United States."
+			},
+			{
+				"title": "Commerce",
+				"summary": "Congress regulates commerce with foreign nations, among the states, and with Native American tribes."
+			},
+			{
+				"title": "Naturalization and bankruptcy",
+				"summary": "Congress sets uniform rules for becoming a citizen and uniform laws on bankruptcy."
+			},
+			{
+				"title": "Money and measures",
+				"summary": "Congress coins money, regulates its value and foreign currency, and sets standards of weights and measures."
+			},
+			{
+				"title": "Counterfeiting",
+				"summary": "Congress punishes counterfeiting of U.S. securities and currency."
+			},
+			{
+				"title": "Post offices",
+				"summary": "Congress establishes post offices and post roads."
+			},
+			{
+				"title": "Patents and copyrights",
+				"summary": "Congress can grant authors and inventors exclusive rights for limited times to promote science and useful arts."
+			},
+			{
+				"title": "Lower federal courts",
+				"summary": "Congress creates federal courts below the Supreme Court."
+			},
+			{
+				"title": "Piracy and international law",
+				"summary": "Congress defines and punishes piracy, felonies on the high seas, and offenses against the law of nations."
+			},
+			{
+				"title": "Declaring war",
+				"summary": "Congress declares war and authorizes capture of enemy property (letters of marque and reprisal)."
+			},
+			{
+				"title": "Raising armies",
+				"summary": "Congress raises and supports armies, with appropriations limited to two years at a time."
+			},
+			{
+				"title": "Navy",
+				"summary": "Congress provides and maintains a navy."
+			},
+			{
+				"title": "Rules for the military",
+				"summary": "Congress makes rules governing the land and naval forces."
+			},
+			{
+				"title": "Calling the militia",
+				"summary": "Congress can call the militia into service to enforce laws, suppress insurrections and repel invasions."
+			},
+			{
+				"title": "Organizing the militia",
+				"summary": "Congress organizes, arms and disciplines the militia; states keep the power to appoint officers and train it."
+			},
+			{
+				"title": "The capital and federal property",
+				"summary": "Congress has exclusive authority over the seat of government (Washington, D.C.) and over federal forts, arsenals and similar places purchased with states' consent."
+			},
+			{
+				"title": "Necessary and Proper Clause",
+				"summary": "Congress can make all laws necessary and proper to carry out its listed powers and all other powers the Constitution gives the federal government."
+			}
+		]
+	},
+	"a1s9": {
+		"section": "Limits on Congress",
+		"clauses": [
+			{
+				"title": "Migration and importation",
+				"summary": "Congress could not ban the importation of enslaved people before 1808, though it could tax it.",
+				"notes": "This clause expired in 1808."
+			},
+			{
+				"title": "Habeas corpus",
+				"summary": "The right to challenge unlawful detention can be suspended only in cases of rebellion or invasion."
+			},
+			{
+				"title": "Attainder and ex post facto",
+				"summary": "Congress cannot punish people by legislative act without trial (bill of attainder) or make acts criminal after the fact (ex post facto)."
+			},
+			{
+				"title": "Direct taxes",
+				"summary": "Direct taxes must be apportioned among the states by population.",
+				"notes": "Modified by the Sixteenth Amendment, which allows a federal income tax without apportionment."
+			},
+			{
+				"title": "No export taxes",
+				"summary": "Congress cannot tax goods exported from any state."
+			},
+			{
+				"title": "No port preferences",
+				"summary": "Congress cannot favor one state's ports over another's, and ships need not pay duties when moving between states."
+			},
+			{
+				"title": "Appropriations",
+				"summary": "Money can be drawn from the Treasury only under appropriations made by law, and a regular public accounting of spending must be published."
+			},
+			{
+				"title": "Titles of nobility",
+				"summary": "The U.S. grants no titles of nobility, and officeholders cannot accept gifts, offices or titles from foreign states without Congress's consent."
+			}
+		]
+	},
+	"a1s10": {
+		"section": "Limits on the States",
+		"clauses": [
+			{
+				"title": "Absolute bans on states",
+				"summary": "States can never make treaties or alliances, coin money, issue paper money, make anything but gold and silver legal tender for debts, pass bills of attainder or ex post facto laws, impair contracts, or grant titles of nobility."
+			},
+			{
+				"title": "Import and export duties",
+				"summary": "States cannot tax imports or exports without Congress's consent, beyond what is needed to inspect them, and any proceeds go to the U.S. Treasury."
+			},
+			{
+				"title": "Peacetime forces and compacts",
+				"summary": "Without Congress's consent, states cannot charge tonnage duties, keep troops or warships in peacetime, make compacts with other states or foreign powers, or wage war unless invaded or in imminent danger."
+			}
+		]
+	},
+	"a2s1": {
+		"section": "The Presidency",
+		"clauses": [
+			{
+				"title": "Executive Vesting Clause",
+				"summary": "Executive power belongs to a President, who serves a four-year term along with a Vice President.",
+				"notes": "The Twenty-Second Amendment limits a President to two elected terms."
+			},
+			{
+				"title": "Appointing electors",
+				"summary": "Each state appoints electors, as many as its senators plus representatives, in a manner its legislature directs. Federal officeholders cannot be electors."
+			},
+			{
+				"title": "Electors vote",
+				"summary": "Describes how electors vote and how the winner is chosen, including the House deciding when there is no majority.",
+				"notes": "Replaced by the Twelfth Amendment, which has electors vote separately for President and Vice President."
+			},
+			{
+				"title": "Time of choosing",
+				"summary": "Congress sets the day electors are chosen and the day they vote, the same nationwide."
+			},
+			{
+				"title": "Qualifications",
+				"summary": "The President must be a natural-born citizen (or citizen at the Constitution's adoption), at least 35, and a resident for 14 years."
+			},
+			{
+				"title": "Vacancy",
+				"summary": "If the President is removed, dies, resigns or cannot serve, the powers pass to the Vice President; Congress can provide for further succession.",
+				"notes": "Succession and disability are now also governed by the Twenty-Fifth Amendment."
+			},
+			{
+				"title": "Compensation",
+				"summary": "The President gets a fixed salary that cannot be changed during the term, and no other payment from the U.S. or the states."
+			},
+			{
+				"title": "Oath of office",
+				"summary": "Before taking office, the President swears or affirms to faithfully execute the office and to preserve, protect and defend the Constitution."
+			}
+		]
+	},
+	"a2s2": {
+		"section": "Presidential Powers",
+		"clauses": [
+			{
+				"title": "Commander in Chief and pardons",
+				"summary": "The President commands the armed forces (and the militia when called into federal service), can demand written opinions from department heads, and can grant reprieves and pardons for federal offenses except in cases of impeachment."
+			},
+			{
+				"title": "Treaties and appointments",
+				"summary": "With the Senate's advice and consent, the President makes treaties (two thirds of senators present must agree) and appoints ambassadors, Supreme Court justices and other officers. Congress can let the President, courts or department heads appoint lesser officers."
+			},
+			{
+				"title": "Recess appointments",
+				"summary": "When the Senate is in recess, the President can fill vacancies temporarily. These appointments expire at the end of the Senate's next session."
+			}
+		]
+	},
+	"a2s3": {
+		"section": "Presidential Duties",
+		"clauses": [
+			{
+				"title": "Presidential Duties",
+				"summary": "The President reports to Congress on the state of the Union, can call Congress into special session, receives ambassadors, must see that the laws are faithfully carried out, and commissions federal officers."
+			}
+		]
+	},
+	"a2s4": {
+		"section": "Impeachment and Removal",
+		"clauses": [
+			{
+				"title": "Impeachment and Removal",
+				"summary": "The President, Vice President and all civil officers can be removed if impeached by the House and convicted by the Senate of treason, bribery, or other high crimes and misdemeanors."
+			}
+		]
+	},
+	"a3s1": {
+		"section": "Judicial Power and Tenure",
+		"clauses": [
+			{
+				"title": "Judicial Power and Tenure",
+				"summary": "Federal judicial power belongs to one Supreme Court and any lower courts Congress creates. Federal judges hold office during good behavior, and their pay cannot be reduced while they serve."
+			}
+		]
+	},
+	"a3s2": {
+		"section": "Jurisdiction of the Federal Courts",
+		"clauses": [
+			{
+				"title": "Types of cases",
+				"summary": "Federal courts can hear cases under the Constitution, federal laws and treaties; cases involving ambassadors; admiralty and maritime cases; disputes where the U.S. is a party; and disputes between states or between citizens of different states.",
+				"notes": "The Eleventh Amendment limits suits against a state by citizens of another state or a foreign country."
+			},
+			{
+				"title": "Original and appellate jurisdiction",
+				"summary": "The Supreme Court hears a few kinds of cases first-hand (those affecting ambassadors and those where a state is a party). In all other cases it is an appeals court, under exceptions and rules Congress can set."
+			},
+			{
+				"title": "Jury trials for crimes",
+				"summary": "Federal crimes, other than impeachments, are tried by jury in the state where the crime was committed."
+			}
+		]
+	},
+	"a3s3": {
+		"section": "Treason",
+		"clauses": [
+			{
+				"title": "Definition of treason",
+				"summary": "Treason is only levying war against the United States or giving aid and comfort to its enemies. Conviction needs two witnesses to the same overt act, or a confession in open court."
+			},
+			{
+				"title": "Punishment for treason",
+				"summary": "Congress sets the punishment for treason, but cannot punish a traitor's heirs (\"corruption of blood\"), and forfeiture of property lasts only for the traitor's lifetime."
+			}
+		]
+	},
+	"a4s1": {
+		"section": "Full Faith and Credit",
+		"clauses": [
+			{
+				"title": "Full Faith and Credit",
+				"summary": "Each state must respect the public acts, records and court judgments of every other state. Congress can regulate how they are proved."
+			}
+		]
+	},
+	"a4s2": {
+		"section": "Interstate Rights and Extradition",
+		"clauses": [
+			{
+				"title": "Privileges and Immunities",
+				"summary": "Citizens of each state are entitled to the same basic privileges and immunities as that state's own citizens when they are in another state."
+			},
+			{
+				"title": "Extradition",
+				"summary": "A state must hand over a person charged with a crime who flees to it, when the governor of the other state demands it."
+			},
+			{
+				"title": "Fugitive Slave Clause",
+				"summary": "Required that a person held to service or labor who escaped to another state be returned to the person claiming them.",
+				"notes": "Superseded by the Thirteenth Amendment, which abolished slavery."
+			}
+		]
+	},
+	"a4s3": {
+		"section": "New States and Federal Territory",
+		"clauses": [
+			{
+				"title": "Admitting new states",
+				"summary": "Congress can admit new states, but cannot create a new state inside an existing one, or by joining states or parts of states, without the consent of the legislatures involved and of Congress."
+			},
+			{
+				"title": "Territory and federal property",
+				"summary": "Congress makes the rules for U.S. territory and other federal property, and nothing in the Constitution is to be read to harm the claims of the United States or any state."
+			}
+		]
+	},
+	"a4s4": {
+		"section": "Guarantee Clause",
+		"clauses": [
+			{
+				"title": "Guarantee Clause",
+				"summary": "The United States guarantees every state a republican form of government and protects each from invasion. It will help against domestic violence when a state requests it."
+			}
+		]
+	},
+	"a5": {
+		"section": "Amending the Constitution",
+		"clauses": [
+			{
+				"title": "Amending the Constitution",
+				"summary": "Amendments can be proposed by two thirds of both houses of Congress, or by a convention called at the request of two thirds of state legislatures. They take effect when ratified by three fourths of the states."
+			}
+		]
+	},
+	"a6": {
+		"section": "Debts, Supremacy and Oaths",
+		"clauses": [
+			{
+				"title": "Prior debts",
+				"summary": "Debts and engagements made before the Constitution remain valid under the new government."
+			},
+			{
+				"title": "Supremacy Clause",
+				"summary": "The Constitution, laws made under it, and treaties are the supreme law of the land, and state judges must follow them over conflicting state law."
+			},
+			{
+				"title": "Oaths and no religious test",
+				"summary": "Federal and state officials must swear or affirm to support the Constitution, and no religious test may be required for any federal office."
+			}
+		]
+	},
+	"a7": {
+		"section": "Ratification",
+		"clauses": [
+			{
+				"title": "Ratification",
+				"summary": "The Constitution takes effect among the states that ratify it once nine states have done so, through state conventions."
+			}
+		]
+	},
+	"am1": {
+		"section": "Religion, speech, press, assembly and petition",
+		"clauses": [
+			{
+				"title": "First Amendment freedoms",
+				"summary": "Congress may not establish a religion or block its free exercise, limit free speech or a free press, or stop people from gathering peacefully and asking the government to fix their grievances."
+			}
+		]
+	},
+	"am2": {
+		"section": "The right to bear arms",
+		"clauses": [
+			{
+				"title": "Right to keep and bear arms",
+				"summary": "Because a well regulated militia is necessary to a free state, the people’s right to keep and carry weapons may not be infringed."
+			}
+		]
+	},
+	"am3": {
+		"section": "Quartering of soldiers",
+		"clauses": [
+			{
+				"title": "No forced quartering",
+				"summary": "Soldiers may not be housed in private homes in peacetime without the owner’s consent, and in wartime only as a law allows."
+			}
+		]
+	},
+	"am4": {
+		"section": "Searches and seizures",
+		"clauses": [
+			{
+				"title": "Searches, seizures and warrants",
+				"summary": "People are protected against unreasonable searches and seizures. A warrant needs probable cause, a sworn statement, and a specific description of the place to be searched and what or who is to be taken."
+			}
+		]
+	},
+	"am5": {
+		"section": "Rights of the accused and of property",
+		"clauses": [
+			{
+				"title": "Grand jury, double jeopardy, self-incrimination, due process",
+				"summary": "Serious federal crimes need a grand jury charge (with military exceptions). No one may be tried twice for the same offense, forced to testify against themselves, or deprived of life, liberty or property without due process, and private property taken for public use must be paid for fairly."
+			}
+		]
+	},
+	"am6": {
+		"section": "Rights in criminal trials",
+		"clauses": [
+			{
+				"title": "Fair criminal trial",
+				"summary": "A person accused of a crime gets a speedy, public trial by an impartial local jury, is told the charge, may confront opposing witnesses and compel favorable ones to appear, and may have a lawyer."
+			}
+		]
+	},
+	"am7": {
+		"section": "Jury trial in civil cases",
+		"clauses": [
+			{
+				"title": "Civil jury trials",
+				"summary": "In common-law lawsuits over more than twenty dollars there is a right to a jury, and a jury’s findings of fact may be re-examined only as the common law allows."
+			}
+		]
+	},
+	"am8": {
+		"section": "Bail, fines and punishment",
+		"clauses": [
+			{
+				"title": "Excessive bail and cruel punishment",
+				"summary": "Bail and fines may not be excessive, and punishments may not be cruel and unusual."
+			}
+		]
+	},
+	"am9": {
+		"section": "Rights retained by the people",
+		"clauses": [
+			{
+				"title": "Unlisted rights",
+				"summary": "Listing certain rights in the Constitution does not mean the people lack others."
+			}
+		]
+	},
+	"am10": {
+		"section": "Powers reserved to the states and the people",
+		"clauses": [
+			{
+				"title": "Reserved powers",
+				"summary": "Powers that the Constitution neither gives to the federal government nor denies to the states belong to the states or the people."
+			}
+		]
+	},
+	"am11": {
+		"section": "Suits against states",
+		"clauses": [
+			{
+				"title": "State immunity from certain suits",
+				"summary": "Federal courts may not hear lawsuits brought against a state by citizens of another state or of a foreign country."
+			}
+		]
+	},
+	"am12": {
+		"section": "Election of the President and Vice President",
+		"clauses": [
+			{
+				"title": "Separate electoral ballots",
+				"summary": "Electors vote separately for President and Vice President, and a majority wins. Without one, the House picks the President from the top three, with one vote per state, and the Senate picks the Vice President from the top two. Anyone ineligible to be President cannot be Vice President.",
+				"notes": "The sentence about the Vice President acting if the House had not chosen by March 4 was superseded by the Twentieth Amendment, Section 3."
+			}
+		]
+	},
+	"am13s1": {
+		"section": "Abolition of slavery",
+		"clauses": [
+			{
+				"title": "Slavery abolished",
+				"summary": "Slavery and forced servitude are banned in the United States, except as punishment for someone duly convicted of a crime."
+			}
+		]
+	},
+	"am13s2": {
+		"section": "Enforcing the abolition of slavery",
+		"clauses": [
+			{
+				"title": "Enforcement",
+				"summary": "Congress may pass laws to enforce the ban on slavery."
+			}
+		]
+	},
+	"am14s1": {
+		"section": "Citizenship, due process and equal protection",
+		"clauses": [
+			{
+				"title": "Citizenship and equal protection",
+				"summary": "Anyone born or naturalized in the United States and subject to its jurisdiction is a citizen. States may not limit the privileges of citizens, take life, liberty or property without due process, or deny anyone equal protection of the laws."
+			}
+		]
+	},
+	"am14s2": {
+		"section": "Apportionment of Representatives",
+		"clauses": [
+			{
+				"title": "Apportionment and voting penalty",
+				"summary": "House seats are divided by counting whole persons. A state that denied the vote to eligible men would have its representation reduced in proportion.",
+				"notes": "The terms about male citizens aged twenty-one have been overtaken: the Nineteenth Amendment barred denying the vote because of sex, and the Twenty-sixth lowered the voting age to eighteen."
+			}
+		]
+	},
+	"am14s3": {
+		"section": "Disqualification for insurrection",
+		"clauses": [
+			{
+				"title": "Insurrection disqualification",
+				"summary": "People who swore to support the Constitution as officials and then joined or aided a rebellion may not hold federal or state office, unless two thirds of each house of Congress lifts the ban."
+			}
+		]
+	},
+	"am14s4": {
+		"section": "The public debt",
+		"clauses": [
+			{
+				"title": "War debts",
+				"summary": "The lawful debt of the United States may not be questioned. Debts incurred to support rebellion, and claims for the loss of freed slaves, are void."
+			}
+		]
+	},
+	"am14s5": {
+		"section": "Enforcing the Fourteenth Amendment",
+		"clauses": [
+			{
+				"title": "Enforcement",
+				"summary": "Congress may pass laws to enforce this amendment."
+			}
+		]
+	},
+	"am15s1": {
+		"section": "Voting rights and race",
+		"clauses": [
+			{
+				"title": "No racial voting bar",
+				"summary": "Citizens may not be denied the vote because of race, color, or having been enslaved."
+			}
+		]
+	},
+	"am15s2": {
+		"section": "Enforcing voting rights",
+		"clauses": [
+			{
+				"title": "Enforcement",
+				"summary": "Congress may pass laws to enforce this amendment."
+			}
+		]
+	},
+	"am16": {
+		"section": "Income tax",
+		"clauses": [
+			{
+				"title": "Federal income tax",
+				"summary": "Congress may tax incomes from any source without dividing the tax among the states by population."
+			}
+		]
+	},
+	"am17": {
+		"section": "Direct election of Senators",
+		"clauses": [
+			{
+				"title": "Senators elected by the people",
+				"summary": "Each state has two senators, elected by its people for six-year terms, with one vote each. Voters need the same qualifications as voters for the largest house of the state legislature."
+			},
+			{
+				"title": "Filling Senate vacancies",
+				"summary": "The governor calls an election to fill a vacancy, and the legislature may let the governor appoint someone until it is held."
+			},
+			{
+				"title": "Sitting Senators unaffected",
+				"summary": "The change did not affect the election or term of senators chosen before the amendment took effect."
+			}
+		]
+	},
+	"am18s1": {
+		"section": "Prohibition of liquor",
+		"clauses": [
+			{
+				"title": "Liquor banned",
+				"summary": "One year after ratification, making, selling, transporting, importing or exporting alcoholic drinks was banned.",
+				"notes": "The whole Eighteenth Amendment was repealed by the Twenty-first Amendment in 1933."
+			}
+		]
+	},
+	"am18s2": {
+		"section": "Enforcing Prohibition",
+		"clauses": [
+			{
+				"title": "Shared enforcement",
+				"summary": "Congress and the states both had power to enforce the ban.",
+				"notes": "The whole Eighteenth Amendment was repealed by the Twenty-first Amendment in 1933."
+			}
+		]
+	},
+	"am18s3": {
+		"section": "Deadline for ratifying Prohibition",
+		"clauses": [
+			{
+				"title": "Seven-year deadline",
+				"summary": "The amendment would have had no effect unless state legislatures ratified it within seven years.",
+				"notes": "The whole Eighteenth Amendment was repealed by the Twenty-first Amendment in 1933."
+			}
+		]
+	},
+	"am19": {
+		"section": "Women’s suffrage",
+		"clauses": [
+			{
+				"title": "No voting bar based on sex",
+				"summary": "Citizens may not be denied the vote because of their sex."
+			},
+			{
+				"title": "Enforcement",
+				"summary": "Congress may pass laws to enforce this amendment."
+			}
+		]
+	},
+	"am20s1": {
+		"section": "When terms begin and end",
+		"clauses": [
+			{
+				"title": "January term dates",
+				"summary": "Presidential and vice presidential terms end at noon on January 20, and congressional terms at noon on January 3."
+			}
+		]
+	},
+	"am20s2": {
+		"section": "Meetings of Congress",
+		"clauses": [
+			{
+				"title": "Yearly meeting",
+				"summary": "Congress meets at least once a year, starting at noon on January 3 unless it sets another day by law."
+			}
+		]
+	},
+	"am20s3": {
+		"section": "Succession before inauguration",
+		"clauses": [
+			{
+				"title": "President-elect dies or fails to qualify",
+				"summary": "If the President-elect dies, the Vice President-elect becomes President. If no President has been chosen or qualified in time, the Vice President-elect acts as President, and Congress may provide for the case where neither is available."
+			}
+		]
+	},
+	"am20s4": {
+		"section": "Death of a candidate in a contingent election",
+		"clauses": [
+			{
+				"title": "Contingent election deaths",
+				"summary": "Congress may provide for what happens if someone the House or Senate could choose as President or Vice President dies while the choice is theirs."
+			}
+		]
+	},
+	"am20s5": {
+		"section": "Effective date",
+		"clauses": [
+			{
+				"title": "When Sections 1 and 2 start",
+				"summary": "The new term and meeting dates took effect on the October 15 after ratification."
+			}
+		]
+	},
+	"am20s6": {
+		"section": "Deadline for ratification",
+		"clauses": [
+			{
+				"title": "Seven-year deadline",
+				"summary": "The amendment would have had no effect unless three fourths of the state legislatures ratified it within seven years."
+			}
+		]
+	},
+	"am21s1": {
+		"section": "Repeal of Prohibition",
+		"clauses": [
+			{
+				"title": "Eighteenth Amendment repealed",
+				"summary": "The ban on liquor in the Eighteenth Amendment is repealed."
+			}
+		]
+	},
+	"am21s2": {
+		"section": "State control of liquor",
+		"clauses": [
+			{
+				"title": "Dry states protected",
+				"summary": "Bringing alcohol into a state or territory in violation of its laws is prohibited."
+			}
+		]
+	},
+	"am21s3": {
+		"section": "Ratification by conventions",
+		"clauses": [
+			{
+				"title": "Seven-year deadline",
+				"summary": "The amendment would have had no effect unless state conventions ratified it within seven years."
+			}
+		]
+	},
+	"am22s1": {
+		"section": "Presidential term limits",
+		"clauses": [
+			{
+				"title": "Two-term limit",
+				"summary": "No one may be elected President more than twice, or more than once after serving over two years of another person’s term. The sitting President when it was proposed was exempt."
+			}
+		]
+	},
+	"am22s2": {
+		"section": "Deadline for ratification",
+		"clauses": [
+			{
+				"title": "Seven-year deadline",
+				"summary": "The amendment would have had no effect unless three fourths of the state legislatures ratified it within seven years."
+			}
+		]
+	},
+	"am23s1": {
+		"section": "Presidential electors for the District of Columbia",
+		"clauses": [
+			{
+				"title": "The District appoints electors",
+				"summary": "The seat of government appoints presidential electors in the way Congress directs."
+			},
+			{
+				"title": "Number and role of District electors",
+				"summary": "The District gets as many electors as it would have as a state, but no more than the least populous state. They count as state electors and follow the Twelfth Amendment."
+			}
+		]
+	},
+	"am23s2": {
+		"section": "Enforcing District representation",
+		"clauses": [
+			{
+				"title": "Enforcement",
+				"summary": "Congress may pass laws to enforce this amendment."
+			}
+		]
+	},
+	"am24s1": {
+		"section": "Poll taxes",
+		"clauses": [
+			{
+				"title": "No poll tax in federal elections",
+				"summary": "Citizens may not be denied the vote in federal primaries or elections for failing to pay a poll tax or any other tax."
+			}
+		]
+	},
+	"am24s2": {
+		"section": "Enforcing the poll tax ban",
+		"clauses": [
+			{
+				"title": "Enforcement",
+				"summary": "Congress may pass laws to enforce this amendment."
+			}
+		]
+	},
+	"am25s1": {
+		"section": "Presidential vacancy",
+		"clauses": [
+			{
+				"title": "Vice President becomes President",
+				"summary": "If the President is removed, dies or resigns, the Vice President becomes President."
+			}
+		]
+	},
+	"am25s2": {
+		"section": "Vice presidential vacancy",
+		"clauses": [
+			{
+				"title": "Filling the vice presidency",
+				"summary": "The President nominates a new Vice President, who takes office once a majority of both houses of Congress confirms."
+			}
+		]
+	},
+	"am25s3": {
+		"section": "Voluntary transfer of power",
+		"clauses": [
+			{
+				"title": "President declares inability",
+				"summary": "A President who declares in writing that they cannot serve hands their powers to the Vice President as Acting President until they declare otherwise."
+			}
+		]
+	},
+	"am25s4": {
+		"section": "Involuntary transfer of power",
+		"clauses": [
+			{
+				"title": "Declared unable by others",
+				"summary": "The Vice President and a majority of the cabinet, or of another body set by Congress, can declare the President unable to serve, and the Vice President immediately acts as President."
+			},
+			{
+				"title": "Dispute over the President’s return",
+				"summary": "The President can declare the inability over and resume power unless the same officials disagree within four days. Congress then decides: only a two-thirds vote of both houses within the time limit keeps the Vice President in charge."
+			}
+		]
+	},
+	"am26s1": {
+		"section": "Voting age",
+		"clauses": [
+			{
+				"title": "Voting at eighteen",
+				"summary": "Citizens eighteen or older may not be denied the vote because of age."
+			}
+		]
+	},
+	"am26s2": {
+		"section": "Enforcing the voting age",
+		"clauses": [
+			{
+				"title": "Enforcement",
+				"summary": "Congress may pass laws to enforce this amendment."
+			}
+		]
+	},
+	"am27": {
+		"section": "Congressional pay",
+		"clauses": [
+			{
+				"title": "Delayed pay changes",
+				"summary": "A law changing the pay of members of Congress takes effect only after the next election of Representatives."
+			}
+		]
+	}
+}
